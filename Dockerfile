@@ -14,6 +14,10 @@ COPY webapp /usr/share/nginx/html/webapp
 
 COPY templates.json /usr/share/nginx/html/webapp/templates.json
 
+COPY ffmpeg/* /usr/share/nginx/html/ffmpeg/
+
+COPY webapp/43.ffmpeg.js /usr/share/nginx/html/
+
 COPY config_template.json /usr/share/nginx/
 
 COPY entrypoint.sh /usr/share/nginx/
