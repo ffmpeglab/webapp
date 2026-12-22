@@ -30,7 +30,7 @@ FFmpegLab is a powerful, browser-based video editing environment that runs entir
 
 The fastest way to try FFmpegLab is to open it in your browser:
 
-👉 **[webapp.ffmpeglab.com/webapp](https://webapp.ffmpeglab.com/webapp)**
+👉 **[ffmpeglab.com/webapp/editor/market](https://ffmpeglab.com/webapp/editor/market)**
 
 No account, no download, no installation. Just open the link and start editing.
 
